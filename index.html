@@ -87,7 +87,8 @@ header{position:relative;overflow:hidden}.winter-flakes{position:absolute;inset:
 .gate-panel .gate-message:empty{min-height:0;margin:0}
 @media(max-width:620px){.activity-flow ol{grid-template-columns:1fr;gap:8px}}
 /* Export choices keep their instructions beside the action they describe. */
-#stage-7 .export-actions{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,195px),1fr));gap:12px;align-items:stretch;width:100%}
+#stage-7 .export-actions{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;align-items:stretch;justify-content:stretch;justify-items:stretch;width:100%}
+@media(max-width:700px){#stage-7 .export-actions{grid-template-columns:minmax(0,1fr)}}
 .export-option{display:flex;flex-direction:column;gap:9px;padding:13px;background:#edf5ef;border:1px solid #c3d8cc;border-radius:8px}
 .export-option button{width:100%;min-height:48px;white-space:normal;line-height:1.25}
 .export-option p{margin:0;color:#355b50;font-size:14px;line-height:1.5}
