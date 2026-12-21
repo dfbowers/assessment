@@ -549,8 +549,8 @@ function instrumentHTML(){const bars=Array.from({length:6},(_,j)=>'<span id="len
 function bridgePartName(i){if(i===0)return "Load the assessment";if(i===7)return "Review the completed strategy";return bridgeParts[i]}
 function setFocus(i,animate=true){
  if(!$("bridgeCanvas"))return;
- $("lensHeading").textContent=i===0?lensPlan[0].name:i===7?(workMode()?"Work task plan":"Assessment strategy"):bridgeNames[i-1];
- $("opticProgress").textContent=i===0?"Setup":i===7?"Review":"Decision "+i+" of 6";
+ $("lensHeading").textContent=i===0?(workMode()?"Work Task Bridge":"Assessment Bridge"):i===7?(workMode()?"Work task plan":"Assessment strategy"):bridgeNames[i-1];
+ $("opticProgress").textContent=i===0?"Getting Started":i===7?"Review":"Decision "+i+" of 6";
  for(let n=1;n<=6;n++){const b=$("lensbar-"+n);b.classList.toggle("done",isDone(n));b.classList.toggle("current",i===n)}
  let body='<strong>'+esc(i===0?(workMode()?"Start with the work task":"Start with the assessment"):i===7?(workMode()?"Your work task plan":"Your assessment strategy"):bridgePartName(i))+'</strong>';
  body+='<span class="bridge-caption-state">'+esc(i<7?lensPlan[i].output:(workMode()?"Your decisions connect the intended result to a reliable workflow.":"Your recorded decisions connect the intended learning to a credible evidence strategy."))+'</span>';
